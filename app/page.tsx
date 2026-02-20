@@ -8,7 +8,9 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Marquee from "@/components/Marquee";
-import Projects from "@/components/Projects";
+import dynamic from "next/dynamic";
+
+const SpiralGallery = dynamic(() => import("@/components/SpiralGallery"), { ssr: false });
 import Services from "@/components/Services";
 import Stats from "@/components/Stats";
 import Contact from "@/components/Contact";
@@ -30,7 +32,7 @@ export default function Home() {
         <Hero />
         <About />
         <Marquee />
-        <Projects />
+        <SpiralGallery />
         <Services />
         <Stats />
         <Contact />
